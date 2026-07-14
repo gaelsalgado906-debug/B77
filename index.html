@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Folde - Icons</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: radial-gradient(circle at 50% 0%, #1e1b4b 0%, #0f172a 100%);
+        }
+
+        .glass {
+            background: rgba(15, 23, 42, 0.65);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+        }
+
+        .glow-cyan {
+            box-shadow: 0 0 40px rgba(6, 182, 212, 0.15);
+        }
+
+        /* Animación flotante para el icono principal */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) scale(1); }
+            50% { transform: translateY(-10px) scale(1.03); }
+        }
+        .animate-float {
+            animation: float 5s ease-in-out infinite;
+        }
+
+        /* Pulso sutil para resaltar */
+        @keyframes subtle-pulse {
+            0%, 100% { opacity: 0.8; }
+            50% { opacity: 1; transform: scale(1.05); }
+        }
+        .animate-subtle-pulse {
+            animation: subtle-pulse 2s infinite ease-in-out;
+        }
+
+        /* Línea de la línea de tiempo */
+        .timeline-line {
+            position: absolute;
+            left: 28px;
+            top: 40px;
+            bottom: 40px;
+            width: 2px;
+            background: linear-gradient(to bottom, #06b6d4, #6366f1, #a855f7);
+            opacity: 0.3;
+        }
+    </style>
+</head>
+<body class="text-slate-100 min-h-screen flex flex-col items-center justify-center p-4 md:p-8">
+
+    <div class="w-full max-w-2xl glass rounded-3xl p-6 md:p-10 relative overflow-hidden glow-cyan">
+        
+        <div class="absolute -top-32 -left-32 w-64 h-64 bg-cyan-500/20 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute -bottom-32 -right-32 w-64 h-64 bg-purple-500/20 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="flex flex-col items-center text-center mb-10">
+            <div class="w-32 h-32 mb-6 animate-float relative flex items-center justify-center">
+                <div class="absolute inset-0 bg-cyan-500/10 rounded-full blur-xl"></div>
+                <svg viewBox="0 0 200 200" class="w-full h-full relative z-10 filter drop-shadow-[0_10px_20px_rgba(6,182,212,0.3)]">
+                    <defs>
+                        <linearGradient id="folderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" style="stop-color:#22d3ee; stop-opacity:0.85" />
+                            <stop offset="50%" style="stop-color:#818cf8; stop-opacity:0.4" />
+                            <stop offset="100%" style="stop-color:#c084fc; stop-opacity:0.1" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M25,55 Q25,35 45,35 L85,35 Q95,35 105,45 L120,60 Q125,65 135,65 L165,65 Q175,65 175,75 L175,155 Q175,165 165,165 L35,165 Q25,165 25,155 Z" fill="url(#folderGrad)" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" />
+                    <circle cx="65" cy="70" r="22" fill="#06b6d4" filter="blur(15px)" opacity="0.8" />
+                    <g transform="translate(85, 80) scale(1.1)">
+                        <path d="M5,2 L15,8 Q17,9 15,10 L5,16 Q3,17 3,15 L3,4 Q3,2 5,2 Z" fill="url(#folderGrad)" opacity="0.9"/>
+                        <text x="20" y="13" fill="#ffffff" font-size="11" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" letter-spacing="0.5" opacity="0.95">folder</text>
+                    </g>
+                    <rect x="40" y="105" width="120" height="15" rx="7.5" fill="rgba(255, 255, 255, 0.12)" stroke="rgba(255, 255, 255, 0.05)" stroke-width="1" />
+                </svg>
+            </div>
+            
+            <h1 class="text-3xl md:text-4xl font-extrabold tracking-tight bg-gradient-to-r from-cyan-400 via-indigo-300 to-purple-400 bg-clip-text text-transparent">
+                Folder Skin Hub
+            </h1>
+            <p class="text-slate-400 mt-2 max-w-md text-sm md:text-base">
+                El centro definitivo para personalizar tus carpetas de Windows con diseños traslúcidos premium.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10 relative z-10">
+            
+            <a href="https://github.com/gaelsalgado906-debug/translucide-icon-for-the-file-" target="_blank" class="group flex flex-col justify-between p-5 rounded-2xl bg-slate-900/50 hover:bg-slate-900/80 border border-slate-800 hover:border-cyan-500/50 transition-all duration-300 transform hover:-translate-y-1">
+                <div class="flex justify-between items-start mb-4">
+                    <div class="p-3 rounded-xl bg-cyan-500/10 text-cyan-400 group-hover:bg-cyan-500 group-hover:text-slate-950 transition-colors">
+                        <i data-lucide="layers" class="w-6 h-6"></i>
+                    </div>
+                    <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-cyan-500/10 text-cyan-400">Premium Packs</span>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg text-white mb-1 group-hover:text-cyan-300 transition-colors">Download Skins for Folder</h3>
+                    <p class="text-slate-400 text-xs">Descarga paquetes de iconos premium alternativos y estilos oscuros/claros.</p>
+                </div>
+            </a>
+
+            <div class="group flex flex-col justify-between p-5 rounded-2xl bg-slate-900/50 border border-slate-800 transition-all duration-300 relative overflow-hidden">
+                <div class="flex justify-between items-start mb-4">
+                    <div id="status-icon" class="p-3 rounded-xl bg-purple-500/10 text-purple-400 transition-all duration-300">
+                        <i id="download-icon" data-lucide="clock" class="w-6 h-6 animate-spin"></i>
+                    </div>
+                    <span id="badge-status" class="text-xs font-semibold px-2.5 py-1 rounded-full bg-purple-500/10 text-purple-400 transition-all">
+                        Esperando... <span id="timer-badge">60s</span>
+                    </span>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg text-white mb-1">Descargar folder (1).ico</h3>
+                    <p class="text-slate-400 text-xs mb-3">Obtén el icono traslúcido mostrado arriba de forma directa y limpia.</p>
+                    
+                    <a id="download-btn-active" href="data:image/x-icon;base64,AAABAAEAEBAQAAEABAAoAQAAFgAAACgAAAAQAAAAIAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA" download="folder (1).ico" class="hidden w-full py-2.5 rounded-xl bg-gradient-to-r from-purple-500 to-indigo-600 hover:from-purple-400 hover:to-indigo-500 text-white font-semibold text-sm flex items-center justify-center gap-2 transition-all shadow-lg shadow-purple-500/20 hover:shadow-purple-500/40 animate-subtle-pulse">
+                        <i data-lucide="download" class="w-4 h-4"></i>
+                        <span>Descargar Icono (.ICO)</span>
+                    </a>
+
+                    <div id="download-btn-disabled" class="w-full py-2.5 rounded-xl bg-slate-950/40 border border-slate-900 text-slate-500 font-medium text-sm flex items-center justify-center gap-2 cursor-not-allowed">
+                        <span>Cargando enlace seguro...</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="border-t border-slate-800/80 pt-8 relative z-10">
+            <h2 class="text-xl font-extrabold text-white mb-6 flex items-center gap-3">
+                <span class="p-1.5 rounded-lg bg-indigo-500/15 text-indigo-400">
+                    <i data-lucide="settings" class="w-5 h-5"></i>
+                </span>
+                Tutorial de Instalación (Windows)
+            </h2>
+
+            <div class="relative pl-8 md:pl-10">
+                <div class="timeline-line"></div>
+
+                <div class="relative mb-8 group">
+                    <div class="absolute -left-10 md:-left-12 top-0 w-8 h-8 rounded-full bg-slate-900 border border-slate-800 text-cyan-400 flex items-center justify-center font-bold text-sm shadow-md group-hover:border-cyan-500 transition-colors">
+                        1
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white flex items-center gap-2">
+                            Abrir propiedades de carpeta
+                            <i data-lucide="mouse-pointer-click" class="w-4 h-4 text-cyan-400"></i>
+                        </h4>
+                        <p class="text-slate-400 text-sm mt-1">
+                            Haz clic derecho sobre la carpeta que deseas personalizar en tu escritorio o explorador, y selecciona <strong class="text-slate-200">Propiedades</strong> al final del menú.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative mb-8 group">
+                    <div class="absolute -left-10 md:-left-12 top-0 w-8 h-8 rounded-full bg-slate-900 border border-slate-800 text-indigo-400 flex items-center justify-center font-bold text-sm shadow-md group-hover:border-indigo-500 transition-colors">
+                        2
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white flex items-center gap-2">
+                            Entrar a Personalizar e Iconos
+                            <i data-lucide="sliders" class="w-4 h-4 text-indigo-400"></i>
+                        </h4>
+                        <p class="text-slate-400 text-sm mt-1">
+                            Dirígete a la pestaña superior llamada <strong class="text-slate-200">Personalizar</strong>. En la sección inferior, haz clic en el botón <strong class="text-slate-200">Cambiar icono...</strong>.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <div class="absolute -left-10 md:-left-12 top-0 w-8 h-8 rounded-full bg-slate-900 border border-slate-800 text-purple-400 flex items-center justify-center font-bold text-sm shadow-md group-hover:border-purple-500 transition-colors">
+                        3
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-white flex items-center gap-2">
+                            Seleccionar tu archivo .ICO
+                            <i data-lucide="folder-open" class="w-4 h-4 text-purple-400"></i>
+                        </h4>
+                        <p class="text-slate-400 text-sm mt-1">
+                            Presiona <strong class="text-slate-200">Examinar...</strong>, localiza el archivo descargado <code class="text-xs bg-slate-950 px-1.5 py-0.5 rounded text-cyan-300 font-mono">folder (1).ico</code>, dale a <strong class="text-slate-200">Aceptar</strong> y finalmente haz clic en <strong class="text-slate-200">Aplicar</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script>
+        lucide.createIcons();
+
+        let secondsLeft = 60;
+        const timerBadge = document.getElementById('timer-badge');
+        const badgeStatus = document.getElementById('badge-status');
+        const btnDisabled = document.getElementById('download-btn-disabled');
+        const btnActive = document.getElementById('download-btn-active');
+        const statusIcon = document.getElementById('status-icon');
+
+        const countdown = setInterval(() => {
+            secondsLeft--;
+            if (timerBadge) {
+                timerBadge.innerText = secondsLeft + 's';
+            }
+
+            if (secondsLeft <= 0) {
+                clearInterval(countdown);
+                
+                // Cambiar estados cuando termine el tiempo
+                badgeStatus.innerText = 'Disponible';
+                badgeStatus.className = 'text-xs font-semibold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400';
+                
+                statusIcon.className = 'p-3 rounded-xl bg-emerald-500/10 text-emerald-400';
+                statusIcon.innerHTML = '<i data-lucide="check-circle" class="w-6 h-6"></i>';
+                
+                btnDisabled.classList.add('hidden');
+                btnActive.classList.remove('hidden');
+                
+                // Recargar los iconos nuevos
+                lucide.createIcons();
+            }
+        }, 1000);
+    </script>
+</body>
+</html>
